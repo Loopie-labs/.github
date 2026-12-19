@@ -4,11 +4,9 @@ Building **[FlightAssistant](https://flightassistant.app)** — the deterministi
 
 ## Open-Source Repositories
 
-| Repository | Description |
-| --- | --- |
-| [`flightassistant-clients`](https://github.com/Loopie-labs/flightassistant-clients) | `@flightassistant/cli`, `@flightassistant/mcp` stdio server, `@flightassistant/client` SDK, OpenAPI v1 contract, and Claude Code skills (`Apache-2.0`). |
-| [`flightassistant-action`](https://github.com/Loopie-labs/flightassistant-action) | GitHub Action (`@v2` / `@v1`) for automated PX4 `.ulg` + ROS 2 `.mcap` CI regression gates and PR summaries (`Apache-2.0`). |
-| [`homebrew-tap`](https://github.com/Loopie-labs/homebrew-tap) | Homebrew formula for the FlightAssistant CLI (`brew install loopie-labs/tap/fa`). |
+- **[`flightassistant-clients`](https://github.com/Loopie-labs/flightassistant-clients)** (`Apache-2.0`) — `@flightassistant/cli`, `@flightassistant/mcp` stdio server, `@flightassistant/client` SDK, OpenAPI v1 contract, and Claude Code skills.
+- **[`flightassistant-action`](https://github.com/Loopie-labs/flightassistant-action)** (`Apache-2.0`, `@v2` / `@v1`) — GitHub Action for automated PX4 `.ulg` + ROS 2 `.mcap` CI regression gates and PR summaries.
+- **[`homebrew-tap`](https://github.com/Loopie-labs/homebrew-tap)** — Homebrew formula for the FlightAssistant CLI (`brew install loopie-labs/tap/fa`).
 
 ## Quick Start
 
