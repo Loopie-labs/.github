@@ -6,7 +6,8 @@ Building **[FlightAssistant](https://flightassistant.app)** — the deterministi
 
 - **[`flight-sync`](https://github.com/Loopie-labs/flight-sync)** (`Apache-2.0`, `v0.1.0`) — Lightweight, offline-first companion-computer daemon (`fa-sync`) for Jetson, VOXL, and Raspberry Pi that pairs PX4 `.ulg` + ROS 2 `.mcap`/`.jsonl` logs and uploads them idempotently.
 - **[`flightassistant-clients`](https://github.com/Loopie-labs/flightassistant-clients)** (`Apache-2.0`) — `@flightassistant/cli`, `@flightassistant/mcp` stdio server, `@flightassistant/client` SDK, OpenAPI v1 contract, and Claude Code skills.
-- **[`flightassistant-action`](https://github.com/Loopie-labs/flightassistant-action)** (`Apache-2.0`, `@v2` / `@v1`) — GitHub Action for automated PX4 `.ulg` + ROS 2 `.mcap` CI regression gates and PR summaries.
+- **[`flightassistant-action`](https://github.com/Loopie-labs/flightassistant-action)** (`Apache-2.0`, `@v2` / `@v1`) — GitHub Actions for automated PX4 `.ulg` + ROS 2 `.mcap` CI regression gates, `require-checks`, SARIF Code Scanning, fix verification (`verify@v2`), fleet drift monitoring (`fleet@v2`), and PR summaries.
+- **[`flightassistant-action-demo`](https://github.com/Loopie-labs/flightassistant-action-demo)** (`Apache-2.0`) — Demo repository showcasing PR flight gates, SITL dual-log analysis, tagged baselines, waivers, `require-checks`, and `verify-fix`.
 - **[`homebrew-tap`](https://github.com/Loopie-labs/homebrew-tap)** (`Apache-2.0`) — Homebrew formula for the FlightAssistant CLI (`brew install loopie-labs/tap/fa`).
 
 ## Quick Start
